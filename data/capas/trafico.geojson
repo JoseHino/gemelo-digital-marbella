@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","actualizado":"2026-11-29T01:08Z","features":[]}
+{"type":"FeatureCollection","actualizado":"2026-11-29T09:16Z","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-4.8924365,36.519337]},"properties":{"tipo":"Vehículo detenido","via":"A-7","km":"1044.201","municipio":"Marbella","gravedad":1,"desde":"2026-11-29T10:12:22.000+01:00","punto":true}}]}
