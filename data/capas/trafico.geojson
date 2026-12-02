@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","actualizado":"2026-12-01T12:04Z","features":[]}
+{"type":"FeatureCollection","actualizado":"2026-12-02T11:11Z","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-4.949246,36.51233]},"properties":{"tipo":"Vehículo detenido","via":"A-7176","km":"2.093","municipio":"Marbella","gravedad":1,"desde":"2026-12-02T11:39:21.000+01:00","punto":true}}]}
