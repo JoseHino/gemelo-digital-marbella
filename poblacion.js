@@ -2,7 +2,7 @@
 // / tasa de generación por habitante de la Junta de Andalucía (Informe de Medio Ambiente, kg/hab·año) prorrateada a los
 // días del mes; población flotante = equivalente − empadronados (INE). Datos del observatorio de residuos de Marbella.
 
-const URL_RESIDUOS = `${GH}/observatorio-residuos-marbella/`;
+const URL_RESIDUOS = `${GHA}/observatorio-residuos-marbella/`; // trasladado a AMMA el 24-11-2026
 const PF = { d: null, i: 0, graf: null };
 const mesTxt = x => new Date(Date.UTC(+x.slice(0, 4), +x.slice(5, 7) - 1, 1)).toLocaleDateString('es-ES', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const mayus = t => t.charAt(0).toUpperCase() + t.slice(1);
