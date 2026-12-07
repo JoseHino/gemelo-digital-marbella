@@ -15,7 +15,7 @@ OUT = os.path.join(BASE, "data", "observatorios.json")
 CAPAS = os.path.join(BASE, "data", "capas")
 os.makedirs(CAPAS, exist_ok=True)
 GH = "https://josehino.github.io"
-GHA = "https://ammaconsulting.github.io"  # observatorios trasladados a AMMA
+GHA = "https://josehino.github.io"  # observatorios trasladados a AMMA
 UA = {"User-Agent": "Mozilla/5.0"}
 
 

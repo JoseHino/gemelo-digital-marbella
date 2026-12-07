@@ -2,7 +2,7 @@
 // Edificios 3D (Catastro INSPIRE, teselas PMTiles) + VUT diarias (mapa de VUT) + observatorios municipales.
 
 const GH = 'https://josehino.github.io';
-const GHA = 'https://ammaconsulting.github.io'; // observatorios trasladados a AMMA
+const GHA = 'https://josehino.github.io'; // observatorios trasladados a AMMA
 const VUT_INDEX = `${GH}/mapa-vut-marbella/vut_index.json`;           // rc18 -> [registro(s), plazas, alta, nº VUT]
 const VUT_PUNTOS = `${GH}/mapa-vut-marbella/VUT_Marbella_geolocalizadas.csv`;
 const fmt = n => (n == null || isNaN(n)) ? '–' : Number(n).toLocaleString('es-ES');
