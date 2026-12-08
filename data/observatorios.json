@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T17:36Z",
+ "actualizado": "2026-12-08T02:58Z",
  "observatorios": [
   {
    "nombre": "Mapa de VUT",
@@ -9,18 +9,18 @@
      "etiqueta": "Viviendas de uso turístico",
      "valor": 15736.0,
      "unidad": "",
-     "periodo": "2026-12-07"
+     "periodo": "2026-12-08"
     },
     {
      "etiqueta": "Plazas en VUT",
      "valor": 91908.0,
      "unidad": "",
-     "periodo": "2026-12-07"
+     "periodo": "2026-12-08"
     }
    ],
    "id": "vut",
    "ok": true,
-   "comprobado": "2026-12-07T17:36Z"
+   "comprobado": "2026-12-08T02:58Z"
   },
   {
    "nombre": "Observatorio Turístico",
@@ -41,7 +41,7 @@
    ],
    "id": "turismo",
    "ok": true,
-   "comprobado": "2026-12-07T17:36Z"
+   "comprobado": "2026-12-08T02:58Z"
   },
   {
    "nombre": "Dashboard DTI",
@@ -97,8 +97,8 @@
     }
    ],
    "id": "dti",
-   "ok": false,
-   "comprobado": "2026-12-07T17:36Z"
+   "ok": true,
+   "comprobado": "2026-12-08T02:58Z"
   },
   {
    "nombre": "Observatorio de Tráfico",
@@ -125,7 +125,7 @@
    ],
    "id": "trafico",
    "ok": true,
-   "comprobado": "2026-12-07T17:36Z"
+   "comprobado": "2026-12-08T02:58Z"
   },
   {
    "nombre": "Observatorio Ambiental",
@@ -157,8 +157,8 @@
     }
    ],
    "id": "ambiental",
-   "ok": false,
-   "comprobado": "2026-12-07T17:36Z"
+   "ok": true,
+   "comprobado": "2026-12-08T02:58Z"
   },
   {
    "nombre": "Observatorio de Residuos",
@@ -173,7 +173,7 @@
    ],
    "id": "residuos",
    "ok": true,
-   "comprobado": "2026-12-07T17:36Z"
+   "comprobado": "2026-12-08T02:58Z"
   }
  ]
 }
