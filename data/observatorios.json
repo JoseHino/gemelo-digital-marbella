@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T10:48Z",
+ "actualizado": "2026-12-16T01:36Z",
  "observatorios": [
   {
    "nombre": "Mapa de VUT",
@@ -9,18 +9,18 @@
      "etiqueta": "Viviendas de uso turístico",
      "valor": 15730.0,
      "unidad": "",
-     "periodo": "2026-12-15"
+     "periodo": "2026-12-16"
     },
     {
      "etiqueta": "Plazas en VUT",
      "valor": 91864.0,
      "unidad": "",
-     "periodo": "2026-12-15"
+     "periodo": "2026-12-16"
     }
    ],
    "id": "vut",
    "ok": true,
-   "comprobado": "2026-12-15T10:48Z"
+   "comprobado": "2026-12-16T01:36Z"
   },
   {
    "nombre": "Observatorio Turístico",
@@ -41,7 +41,7 @@
    ],
    "id": "turismo",
    "ok": true,
-   "comprobado": "2026-12-15T10:48Z"
+   "comprobado": "2026-12-16T01:36Z"
   },
   {
    "nombre": "Dashboard DTI",
@@ -98,7 +98,7 @@
    ],
    "id": "dti",
    "ok": true,
-   "comprobado": "2026-12-15T10:48Z"
+   "comprobado": "2026-12-16T01:36Z"
   },
   {
    "nombre": "Observatorio de Tráfico",
@@ -125,7 +125,7 @@
    ],
    "id": "trafico",
    "ok": true,
-   "comprobado": "2026-12-15T10:48Z"
+   "comprobado": "2026-12-16T01:36Z"
   },
   {
    "nombre": "Observatorio Ambiental",
@@ -133,32 +133,32 @@
    "kpis": [
     {
      "etiqueta": "Cobertura vegetal",
-     "valor": 62.6,
+     "valor": 48.4,
      "unidad": "%",
-     "periodo": "2026-04"
+     "periodo": "2026-10"
     },
     {
      "etiqueta": "Suelo sellado",
-     "valor": 13.3,
+     "valor": 27.1,
      "unidad": "%",
-     "periodo": "2026-04"
+     "periodo": "2026-10"
     },
     {
      "etiqueta": "Temperatura superficial",
-     "valor": 16.2,
+     "valor": 23.0,
      "unidad": "°C",
-     "periodo": "2026-04"
+     "periodo": "2026-10"
     },
     {
      "etiqueta": "Absorción de CO₂",
-     "valor": 8126.0,
+     "valor": 6275.0,
      "unidad": "TNCO2/mes",
-     "periodo": "2026-04"
+     "periodo": "2026-10"
     }
    ],
    "id": "ambiental",
    "ok": true,
-   "comprobado": "2026-12-15T10:48Z"
+   "comprobado": "2026-12-16T01:36Z"
   },
   {
    "nombre": "Observatorio de Residuos",
@@ -173,7 +173,7 @@
    ],
    "id": "residuos",
    "ok": true,
-   "comprobado": "2026-12-15T10:48Z"
+   "comprobado": "2026-12-16T01:36Z"
   }
  ]
 }
