@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-18T13:14Z",
+ "actualizado": "2026-12-18T18:19Z",
  "avisos": [
+  {
+   "zona": "Sol y Guadalhorce",
+   "nivel": "amarillo",
+   "fenomeno": "viento",
+   "inicio": "2026-12-19T18:00:00+00:00",
+   "fin": "2026-12-19T22:59:59+00:00"
+  },
   {
    "zona": "Costa - Sol y Guadalhorce",
    "nivel": "amarillo",
