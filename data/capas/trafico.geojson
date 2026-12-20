@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","actualizado":"2026-12-20T00:38Z","features":[]}
+{"type":"FeatureCollection","actualizado":"2026-12-20T11:59Z","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-4.733679,36.503906]},"properties":{"tipo":"Vehículo detenido","via":"AP-7","km":"1026.35","municipio":"Mijas","gravedad":1,"desde":"2026-12-20T12:20:32.000+01:00","punto":true}}]}
