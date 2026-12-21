@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","actualizado":"2026-12-20T20:39Z","features":[]}
+{"type":"FeatureCollection","actualizado":"2026-12-21T00:18Z","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-4.895487,36.517895]},"properties":{"tipo":"Corte o restricción","via":"AP-7","km":"1044.0","municipio":"Marbella","gravedad":1,"desde":"2026-12-21T00:50:00.000+01:00","punto":true}}]}
