@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","actualizado":"2026-12-24T22:40Z","features":[]}
+{"type":"FeatureCollection","actualizado":"2026-12-25T02:57Z","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-5.03165,36.49694]},"properties":{"tipo":"Vehículo detenido","via":"AP-7","km":"1055.42","municipio":"Benahavís","gravedad":1,"desde":"2026-12-25T03:54:25.000+01:00","punto":true}}]}
